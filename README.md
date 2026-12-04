@@ -5,7 +5,7 @@ fondre la neige dans un caquelon géant… jusqu'au château !
 
 ## Jouer (Windows)
 
-1. Va dans **Releases** (à droite) et télécharge `SnowWayOut-demo-Gruyeres.zip`.
+1. Télécharge le jeu : **[SnowWayOut-demo-Gruyeres.zip](https://github.com/SystemIQ22/Snow-Way-Out-demo/raw/main/SnowWayOut-demo-Gruyeres.zip)** (34 Mo).
 2. Décompresse le dossier (clic droit > Extraire tout).
 3. Lance `SnowWayOut.exe`. Si Windows affiche « Windows a protégé votre
    ordinateur » (le jeu n'est pas signé) : **Informations complémentaires**
